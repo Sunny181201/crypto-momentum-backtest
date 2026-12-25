@@ -1,4 +1,4 @@
-# Crypto Long/Short Momentum Backtest
+# crypto_backtest.py
 
 A learning project: does 30-day momentum work on BTC, ETH, BNB and SOL?
 
